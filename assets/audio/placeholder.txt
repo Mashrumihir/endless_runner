@@ -1,0 +1,2 @@
+Placeholder file to ensure assets/audio directory exists.
+Please place your audio files (cyber_bgm.mp3, jump.wav, slide.wav, etc.) in this folder.
